@@ -1,5 +1,6 @@
-# 💫 About Me:
-AI Engineer || Data Scientist
+#  About Me:
+AI Developer/ Computer Vision Engineer
+
 
 
 ## 🌐 Socials:
