@@ -1,22 +1,121 @@
-#  About Me:
-AI Developer/ Computer Vision Engineer
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ahmed%20Fahim&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Developer%20%C2%B7%20Computer%20Vision%20Engineer&descSize=18&descAlignY=60" width="100%" alt="Ahmed Fahim, AI Developer and Computer Vision Engineer" />
 
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Detection+%C2%B7+Tracking+%C2%B7+Pose+Estimation;Turning+models+into+working+products;From+notebook+to+deployed+app" alt="Detection, tracking and pose estimation. Turning models into working products." />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/longlivewama) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/longlivewama) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ahhmed_fahim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmedfahim20004@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/longlivewama)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ahhmed_fahim)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/longlivewama)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedfahim20004@gmail.com)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=longlivewama&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=longlivewama&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=longlivewama&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=longlivewama&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 👋 About Me
+
+I build computer vision systems and the software around them: training the model, serving it behind an API, and giving people an interface they can actually use.
+
+- 🔭 **Focus:** object detection, multi-object tracking, pose estimation and video analytics
+- 🧠 **Also working with:** fine-tuned LLMs, diffusion models and NLP
+- 🛠️ **Ship with:** FastAPI, React / Next.js, PostgreSQL and Docker
+- 📍 **Based in:** Egypt
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/longlivewama/driver-monitoring-system">Driver Monitoring System</a></h3>
+      <p>Detects drowsiness, phone use, smoking, drinking, looking away and seatbelt use from a single camera, running locally.</p>
+      <p><code>YOLO11</code> <code>MediaPipe</code> <code>FastAPI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧱 <a href="https://github.com/longlivewama/tilescan-tile-defect-detection">TileScan</a></h3>
+      <p>Finds holes, edge chips and cracks in tile photos and returns an accept / reject decision. Built on 7,992 images.</p>
+      <p><code>YOLO11s</code> <code>Streamlit</code> <code>Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/longlivewama/SentinelCam">SentinelCam</a></h3>
+      <p>Fall detection on live cameras and uploaded video, with pose estimation, person tracking and evidence-backed alerts.</p>
+      <p><code>YOLOv8</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎾 <a href="https://github.com/longlivewama/CourtVision-AI">CourtVision AI</a></h3>
+      <p>Tennis video analysis: ball and player tracking, movement heatmaps and top-down court projection.</p>
+      <p><code>Computer Vision</code> <code>DeepSORT</code> <code>Homography</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👕 <a href="https://github.com/longlivewama/virtual-try-on-ai-runpod">Virtual Try-On AI</a></h3>
+      <p>Diffusion-based garment try-on, packaged as a GPU serverless worker.</p>
+      <p><code>CatVTON</code> <code>Diffusion</code> <code>RunPod</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏟️ <a href="https://github.com/longlivewama/court-flow">CourtFlow</a></h3>
+      <p>Full-stack booking and club management platform for padel venues, with deposit verification and audit logging.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+</table>
+
+### ✨ More Work
+
+| Project | What it does |
+|---|---|
+| ☕ [Digital Loyalty Cards](https://github.com/longlivewama/digital-loyalty-cards) | Apple & Google Wallet loyalty cards for a coffee shop · [Live demo](https://digital-loyalty-cards.vercel.app) |
+| 📏 [EdgeVision](https://github.com/longlivewama/EdgeVision-Dynamic-Spatial-Quantized-YOLOv11) | Quantized YOLOv11 Nano for camera-based measurement, 75% smaller model |
+| 🩺 [FEMOZ AI](https://github.com/longlivewama/Fine-Tuned-DeepSeek-R1-Medical-Ai-Assistant-LLM-) | DeepSeek-R1 8B fine-tuned with Unsloth for medical reasoning |
+| 🔥 [Fire & Smoke Detection](https://github.com/longlivewama/fire-and-smoke-detection) | YOLOv8 detector with ONNX export and OpenCV inference |
+
+## 💻 Tech Stack
+
+**AI & Computer Vision**
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,anaconda" alt="Python, PyTorch, TensorFlow, OpenCV, scikit-learn, C++, Anaconda" />
+
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Backend & Web**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,ts,react,nextjs,nodejs,express" alt="FastAPI, Flask, Django, TypeScript, React, Next.js, Node.js, Express" />
+
+**Data & DevOps**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,redis,docker,githubactions,git,vercel" alt="PostgreSQL, MySQL, Supabase, Redis, Docker, GitHub Actions, Git, Vercel" />
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=longlivewama&theme=github_dark" width="98%" alt="Contribution activity" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=longlivewama&theme=github_dark" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=longlivewama&theme=github_dark" width="49%" alt="Most used languages by commit" />
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=longlivewama&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+**Open to collaborating on computer vision and AI projects. Let's talk!** 🤝
+
+<img src="https://komarev.com/ghpvc/?username=longlivewama&color=2c5364&style=flat-square&label=Profile+views" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
+
+</div>
