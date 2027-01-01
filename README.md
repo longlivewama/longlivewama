@@ -23,31 +23,15 @@ I'm an AI developer and computer vision engineer. I build AI products end to end
 
 <table>
   <tr>
-    <th>Computer Vision</th>
-    <th>LLMs, Generative AI and NLP</th>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/longlivewama/SentinelCam">SentinelCam</a></h3>
       <p>Fall detection on live cameras and uploaded video, with pose estimation, person tracking and evidence-backed alerts.</p>
       <p><code>YOLOv8</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/longlivewama/Fine-Tuned-DeepSeek-R1-Medical-Ai-Assistant-LLM-">FEMOZ AI</a></h3>
-      <p>DeepSeek-R1 8B fine-tuned for step-by-step medical reasoning, using a chain-of-thought dataset.</p>
-      <p><code>DeepSeek-R1</code> <code>Unsloth</code> <code>LoRA</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/longlivewama/driver-monitoring-system">Driver Monitoring System</a></h3>
       <p>Detects drowsiness, phone use, smoking, drinking, looking away and seatbelt use from a single camera, running locally.</p>
       <p><code>YOLO11</code> <code>MediaPipe</code> <code>FastAPI</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/longlivewama/virtual-try-on-ai-runpod">Virtual Try-On AI</a></h3>
-      <p>Diffusion-based garment try-on, packaged as a GPU serverless worker.</p>
-      <p><code>CatVTON</code> <code>Diffusion</code> <code>RunPod</code></p>
     </td>
   </tr>
   <tr>
@@ -57,9 +41,21 @@ I'm an AI developer and computer vision engineer. I build AI products end to end
       <p><code>DeepSORT</code> <code>Homography</code> <code>Computer Vision</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/longlivewama/Multi-Model-NLP-The-Semantic-Convergence-Discrepancy-Matrix-SCDM-">SCDM</a></h3>
-      <p>Named entity recognition that combines several models and rules through weighted voting.</p>
-      <p><code>BERT</code> <code>GLiNER</code> <code>spaCy</code> <code>Gradio</code></p>
+      <h3><a href="https://github.com/longlivewama/virtual-try-on-ai-runpod">Virtual Try-On AI</a></h3>
+      <p>Diffusion-based garment try-on, packaged as a GPU serverless worker.</p>
+      <p><code>CatVTON</code> <code>Diffusion</code> <code>RunPod</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/longlivewama/tilescan-tile-defect-detection">TileScan</a></h3>
+      <p>Tile defect detection trained on 7,992 images, with an accept / reject decision for each tile.</p>
+      <p><code>YOLO11s</code> <code>Streamlit</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/longlivewama/court-flow">CourtFlow</a></h3>
+      <p>Full-stack booking and club management platform for padel venues, with deposit verification and audit logging.</p>
+      <p><code>Next.js</code> <code>Express</code> <code>PostgreSQL</code></p>
     </td>
   </tr>
 </table>
@@ -68,11 +64,11 @@ I'm an AI developer and computer vision engineer. I build AI products end to end
 
 | Project | What it does |
 |---|---|
-| [TileScan](https://github.com/longlivewama/tilescan-tile-defect-detection) | Tile defect detection with an accept / reject decision, built on 7,992 images |
-| [CourtFlow](https://github.com/longlivewama/court-flow) | Full-stack booking and club management platform for padel venues |
 | [Digital Loyalty Cards](https://github.com/longlivewama/digital-loyalty-cards) | Apple and Google Wallet loyalty cards for a coffee shop · [Live demo](https://digital-loyalty-cards.vercel.app) |
 | [EdgeVision](https://github.com/longlivewama/EdgeVision-Dynamic-Spatial-Quantized-YOLOv11) | Quantized YOLOv11 Nano for camera-based measurement, 75% smaller model |
+| [FEMOZ AI](https://github.com/longlivewama/Fine-Tuned-DeepSeek-R1-Medical-Ai-Assistant-LLM-) | DeepSeek-R1 8B fine-tuned with Unsloth for step-by-step medical reasoning |
 | [DermaMate](https://github.com/longlivewama/DermaMate) | Skin condition classifier with PDF reports and voice feedback |
+| [SCDM](https://github.com/longlivewama/Multi-Model-NLP-The-Semantic-Convergence-Discrepancy-Matrix-SCDM-) | Named entity recognition that combines several models through weighted voting |
 | [Fire and Smoke Detection](https://github.com/longlivewama/fire-and-smoke-detection) | YOLOv8 detector with ONNX export and OpenCV inference |
 | [Question Answering](https://github.com/longlivewama/Question-Answering-Using-Transformers) | BERT, RoBERTa and ALBERT compared on SQuAD |
 | [Text-to-Image](https://github.com/longlivewama/Text-to-Image-Generation-with-LLMs) | Stable Diffusion image generation with a Gradio interface |
